@@ -1,0 +1,11 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "lmstudio/gemma-4-31b-it-mlx",
+  "providers": {
+    "lmstudio": {
+      "settings": {
+        "baseURL": "http://localhost:1235/v1"
+      }
+    }
+  }
+}
